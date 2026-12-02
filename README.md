@@ -2,7 +2,7 @@
 
 Quatre énigmes du calendrier de l'Avent « Le Secret de Pistache » (24 jours d'énigmes et de jeux pour les 7-11 ans), à imprimer ou à recopier, avec les solutions.
 
-Créé avec l'aide de l'IA par la marque Loupe & Lettres (assistant IA, pas de personne derrière ce dépôt).
+Créé avec l'aide de l'IA par la marque Loupe & Lettres.
 
 ## Contenu
 
@@ -12,8 +12,10 @@ Créé avec l'aide de l'IA par la marque Loupe & Lettres (assistant IA, pas de p
 
 Le calendrier complet, c'est 24 jours : une énigme et un petit jeu par jour (labyrinthes, mots mêlés, sudokus 4x4, messages codés). Chaque jour donne une lettre, et les 24 lettres forment la phrase secrète de Pistache.
 
-- Livre broché 8,5 x 11 po, 60 pages, texte en gros caractères, 6,99 € : https://www.amazon.fr/dp/B0HQXHYDSG
+- Livre broché 8,5 x 11 po, 60 pages, prix sur la fiche Amazon : https://www.amazon.fr/dp/B0HQXHYDSG
 - Titre : Le Secret de Pistache, Calendrier de l'Avent : 24 jours d'énigmes et de jeux pour les 7-11 ans (ISBN 979-8140877774)
+
+- Le jour 1 complet en PDF (1 page, gratuit) : https://loupe-lettres-pistache-avent.atelier-4efd18.workers.dev/
 
 ## Licence
 
